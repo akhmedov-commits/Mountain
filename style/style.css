@@ -1,0 +1,208 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --font-family: "Share Tech Mono";
+}
+
+.container {
+  max-width: 1110px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0 15px;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.body {
+  background: #fbfbfb;
+}
+
+.header {
+  border: 1px solid #242424;
+  background: #fff;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1110px;
+  margin: 0 auto;
+  align-items: center;
+  padding: 10px;
+}
+
+.nav__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 378px;
+}
+
+.nav__list_link {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  color: #242424;
+  text-decoration: none;
+}
+
+.nav__list_link:hover {
+  text-decoration: underline;
+}
+
+.nav__btn {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  color: #242424;
+  border: 1px solid #000;
+  background: #fff;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+}
+
+.header__title {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 80px;
+  color: #242424;
+}
+
+.header__btn {
+  border: 2px solid #242424;
+  width: 263px;
+  height: 60px;
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  color: #242424;
+}
+
+.header__content {
+  height: 802px;
+  background: url(../img/fon.png) center center / cover;
+  padding-bottom: 70px;
+}
+
+.header__inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  height: 100%;
+}
+
+.header__title {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 80px;
+  color: #242424;
+  margin: 0 auto;
+  margin-bottom: 40px;
+}
+
+.hero__btn {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 24px;
+  color: #242424;
+  border: 2px solid #242424;
+  width: 263px;
+  height: 60px;
+  text-decoration: none;
+  margin: 0 auto;
+  text-align: center;
+  padding: 14px;
+  margin-bottom: 70px;
+}
+
+.mountain {
+  max-width: 1110px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  margin-bottom: 80px;
+}
+
+.mountain__left {
+  max-width: 639px;
+  max-height: 382px;
+  margin-right: 20px;
+}
+
+.mountain__right_title {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 40px;
+  color: #242424;
+  margin-bottom: 20px;
+}
+
+.mountain__right_text {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  color: #242424;
+  max-width: 451px;
+}
+
+.footer {
+  border: 1px solid #242424;
+  background: #fbfbfb;
+}
+
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  max-width: 1110px;
+  margin: 0 auto;
+  align-items: center;
+  padding: 40px;
+}
+
+.footer__inner_block {
+  max-width: 270px;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer__inner_title {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 90%;
+  color: #242424;
+  margin-bottom: 20px;
+}
+
+.footer__inner_text {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  color: #242424;
+}
+
+.footer__list_link {
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 90%;
+  color: #242424;
+  margin-bottom: 20px;
+  list-style: disc;
+  text-decoration: none;
+}
+
+.footer__listsc {
+  max-width: 169px;
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}

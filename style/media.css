@@ -1,0 +1,143 @@
+@media (max-width:1400px) {}
+
+@media (max-width:1200px) {
+  .nav {
+    padding: 20px;
+  }
+
+  .mountain {
+    padding: 0px 20px;
+  }
+}
+
+@media (max-width:992px) {
+  img {
+    max-width: 410px;
+  }
+
+  .mountain__right_text {
+    font-size: 17px;
+    max-height: 290px;
+  }
+
+  .mountain__right_title {
+    margin-bottom: 15px;
+  }
+
+  .mountain {
+    max-width: 768px;
+    margin-bottom: 30px;
+    max-height: 350px;
+  }
+
+  .header__title {
+    font-size: 63px;
+    margin-bottom: 50px;
+  }
+
+  .hero__btn {
+    max-width: 230px;
+  }
+}
+
+@media (max-width:768px) {
+  .header__title {
+    font-size: 47px;
+  }
+
+  .hero__btn {
+    max-width: 200px;
+  }
+
+  .mountain__right_text {
+    font-size: 13px;
+  }
+
+  img {
+    max-width: 320px;
+  }
+
+  .mountain__right_title {
+    font-size: 25px;
+  }
+
+  .footer__inner_text,
+  .footer__list_link,
+  .footer__listsc {
+    font-size: 14px;
+    margin-bottom: 15px;
+    max-width: 200px;
+  }
+
+  .footer__inner {
+    padding: 25px;
+  }
+
+  .header__content {
+    max-height: 550px;
+  }
+
+  .nav__list {
+    max-width: 340px;
+  }
+
+  .mountain__left,
+  .mountain__right {
+    align-items: center;
+  }
+
+  .mountain{
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width:576px) {
+  img{
+    max-width: 180px;
+  }
+
+  .footer__listsc img{
+    width: 20px;
+    height: 20px;
+  }
+
+  .footer__inner_text{
+    font-size: 12px;
+  }
+
+  .footer__inner_title{
+    margin-bottom: 15px;
+  }
+
+  .mountain__right_text{
+    font-size: 12px;
+  }
+  .header__content {
+    max-height: 400px;
+  }
+
+  .header__title{
+    font-size: 33px;
+  }
+
+  .hero__btn{
+    max-width: 100px;
+    max-height: 50px;
+  }
+
+  .nav__list_link{
+    font-size: 18px;
+  }
+
+  .nav__btn{
+    font-size: 15px;
+    max-width: 20px;
+    max-height: 25px;
+  }
+
+  .nav{
+    padding: 10px;
+  }
+}
+
+@media (max-width:390px) {}
